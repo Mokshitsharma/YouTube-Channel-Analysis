@@ -52,7 +52,7 @@ pip install pandas requests
 Run the script and enter the YouTube channel URL when prompted:
 
 ```bash
-python youtube_channel_fetcher.py
+python "youtube _data_analysis.py"
 ```
 
 Example channel URL formats supported:
@@ -82,7 +82,6 @@ The script will fetch all videos, extract statistics, and save to `yt_channel_da
 
 MIT License — free for personal and educational use.
 
-***
 
 ---
 
