@@ -9,6 +9,11 @@
 
 </div>
 
+## Problem statement
+
+YouTube Studio shows creators their own numbers, but analysing a competitor's or any public channel (which
+videos work, how engagement changes over time) needs the data in one table.
+
 ## ✨ Highlights
 
 - Pulls every video's stats with YouTube Data API v3
@@ -78,6 +83,21 @@ The script will fetch all videos, extract statistics, and save to `yt_channel_da
 - Video like counts or comments might be disabled on some videos, presenting as zero.
 - The script converts ISO 8601 video duration format to seconds.
 
+## Tech stack
+
+Python, requests, pandas, YouTube Data API v3, Power BI.
+
+## Results
+
+`yt_channel_data.csv` holds every video of the channel with views, likes, comments, duration and engagement
+rates, ready for the Power BI analysis.
+
+## Limitations and future work
+
+- The free API quota limits how many channels can be fetched per day.
+- Add a scheduled refresh to track growth over time.
+
+
 ## License
 
 MIT License — free for personal and educational use.
@@ -86,3 +106,5 @@ MIT License — free for personal and educational use.
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
